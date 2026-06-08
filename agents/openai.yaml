@@ -1,0 +1,7 @@
+interface:
+  display_name: "Go Backend Resume Coach"
+  short_description: "Go resume bullets and interview Q&A"
+  default_prompt: "Use $go-backend-resume-coach to package my Go backend, cloud-native, or AI project code plus internship/work experience into evidence-based autumn recruiting resume bullets, then generate likely interviewer follow-up questions from the final resume."
+
+policy:
+  allow_implicit_invocation: true
